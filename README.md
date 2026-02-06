@@ -31,6 +31,7 @@ Automatically sync your Fathom meeting recordings to Obsidian, creating separate
    OBSIDIAN_URL=your-obsidian-url-here
    SUMMARIES_PATH=path in obsidian vault
    TRANSCRIPTS_PATH=path in obsidian vault
+   STATE_FILE=logged_meetings.json
    ```
 
 3. Make sure Obsidian is running with the Local REST API plugin enabled
