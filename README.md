@@ -29,8 +29,8 @@ Automatically sync your Fathom meeting recordings to Obsidian, creating separate
    FATHOM_API_KEY=your-fathom-api-key-here
    OBSIDIAN_API_KEY=your-obsidian-api-key-here
    OBSIDIAN_URL=your-obsidian-url-here
-   SUMMARIES_PATH=path in obsidian vault
-   TRANSCRIPTS_PATH=path in obsidian vault
+   SUMMARIES_PATH=path to write to in Obsidian vault
+   TRANSCRIPTS_PATH=path to write to in Obsidian vault
    STATE_FILE=logged_meetings.json
    ```
 
